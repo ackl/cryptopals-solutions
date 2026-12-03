@@ -1,5 +1,5 @@
 import string
-from challenge2 import byte_xor
+from .challenge2 import byte_xor
 
 ords = [ord(x) for x in string.ascii_letters + ' ']
 

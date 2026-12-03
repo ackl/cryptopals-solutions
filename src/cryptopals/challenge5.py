@@ -1,4 +1,4 @@
-from challenge2 import byte_xor
+from .challenge2 import byte_xor
 
 def repeating_key_xor(x, key):
     quotient = len(x) // len(key)

@@ -1,5 +1,5 @@
 import base64
-from challenge6 import chunk
+from .challenge6 import chunk
 
 def is_ecb(ciphertext):
     blocks = list(chunk(ciphertext, 16))

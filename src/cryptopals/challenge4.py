@@ -1,4 +1,4 @@
-from challenge3 import predict_key, ords
+from .challenge3 import predict_key, ords
 
 def is_english_plaintext(x):
     return (sum([c in ords for c in x]) / len(x)) > 0.9

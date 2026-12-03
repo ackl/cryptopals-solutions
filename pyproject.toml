@@ -1,0 +1,22 @@
+[project]
+name = "cryptopals-solutions"
+version = "0.1.0"
+description = "naive cryptopals solutions in python"
+readme = "README.md"
+authors = [
+    { name = "Andrew Low", email = "contact@ackl.me" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pycryptodome>=4.7.0",
+]
+
+[project.scripts]
+cryptopals-solutions = "cryptopals:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "cryptopals"

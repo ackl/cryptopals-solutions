@@ -1,7 +1,7 @@
 import re
-from challenge11 import generate_key
-from challenge10 import aes_ecb_encrypt, aes_ecb_decrypt
-from challenge9 import pkcs_pad
+from .challenge11 import generate_key
+from .challenge10 import aes_ecb_encrypt, aes_ecb_decrypt
+from .challenge9 import pkcs_pad
 
 global_key = generate_key()
 

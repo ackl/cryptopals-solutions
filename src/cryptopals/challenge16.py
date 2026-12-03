@@ -1,8 +1,8 @@
 import urllib.parse
-from challenge11 import generate_key
-from challenge10 import aes_cbc_decrypt, aes_cbc_encrypt
-from challenge9 import pkcs_pad
-from challenge6 import chunk
+from .challenge11 import generate_key
+from .challenge10 import aes_cbc_decrypt, aes_cbc_encrypt
+from .challenge9 import pkcs_pad
+from .challenge6 import chunk
 
 # global_key = generate_key()
 # global_iv = generate_key()

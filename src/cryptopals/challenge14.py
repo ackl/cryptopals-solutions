@@ -1,10 +1,10 @@
 import base64
 import random
-from challenge12 import find_next_byte
-from challenge11 import generate_key, get_rand_bytes
-from challenge10 import aes_ecb_encrypt, aes_cbc_encrypt
-from challenge9 import pkcs_pad
-from challenge6 import chunk
+from .challenge12 import find_next_byte
+from .challenge11 import generate_key, get_rand_bytes
+from .challenge10 import aes_ecb_encrypt, aes_cbc_encrypt
+from .challenge9 import pkcs_pad
+from .challenge6 import chunk
 
 global_key = generate_key()
 

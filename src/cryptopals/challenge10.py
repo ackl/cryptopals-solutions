@@ -1,9 +1,9 @@
 import base64
 from Crypto.Cipher import AES
-from challenge9 import pkcs_pad
-from challenge7 import aes_ecb_decrypt
-from challenge6 import chunk
-from challenge2 import byte_xor
+from .challenge9 import pkcs_pad
+from .challenge7 import aes_ecb_decrypt
+from .challenge6 import chunk
+from .challenge2 import byte_xor
 
 def aes_ecb_encrypt(plaintext, key):
     cipher = AES.new(key, AES.MODE_ECB)

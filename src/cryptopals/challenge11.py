@@ -1,8 +1,8 @@
 import secrets
 import random
-from challenge10 import aes_ecb_encrypt, aes_cbc_encrypt
-from challenge9 import pkcs_pad
-from challenge6 import chunk
+from .challenge10 import aes_ecb_encrypt, aes_cbc_encrypt
+from .challenge9 import pkcs_pad
+from .challenge6 import chunk
 
 def generate_key():
     return get_rand_bytes(16)

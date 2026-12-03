@@ -1,7 +1,7 @@
 import base64
-from challenge2 import byte_xor
-from challenge3 import predict_key, ords
-from challenge5 import repeating_key_xor
+from .challenge2 import byte_xor
+from .challenge3 import predict_key, ords
+from .challenge5 import repeating_key_xor
 
 # bit level hamming distance
 def hamming_distance(a, b):
